@@ -129,7 +129,7 @@ pnpm install
 pnpm dev
 ```
 
-Open [http://localhost:5173](http://localhost:5173) in your browser. Changes hot-reload instantly.
+Open [http://localhost:8443](http://localhost:8443) in your browser. Changes hot-reload instantly.
 
 ### 4. Build for production
 
