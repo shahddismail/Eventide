@@ -106,7 +106,7 @@ vite.config.ts   # Vite + Tailwind v4 + React plugin
 
 ```bash
 git clone https://github.com/shahddismail/Eventide.git
-cd eventide-app
+cd Eventide
 ```
 
 ### 2. Install dependencies
