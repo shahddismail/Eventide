@@ -111,7 +111,7 @@ cd Eventide
 
 ### 2. Install dependencies
 
-Requires **Node.js 20+** and **pnpm**. If you don't have pnpm in command prompt:
+Requires **Node.js 20+** and **pnpm**. If you don't have pnpm in command prompt run as adminstrator:
 
 ```bash
 npm install -g pnpm
